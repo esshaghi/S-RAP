@@ -116,7 +116,7 @@ S-RAP/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/S-RAP.git
+git clone https://github.com/esshaghi/S-RAP.git
 cd S-RAP
 
 # 2. (Recommended) Create and activate a virtual environment
